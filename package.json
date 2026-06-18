@@ -29,6 +29,6 @@
   },
   "devDependencies": {
     "eslint": "^6.3.0",
-    "jest": "^24.9.0"
+    "jest": "^30.4.2"
   }
 }
